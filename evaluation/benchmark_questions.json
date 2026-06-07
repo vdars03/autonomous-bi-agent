@@ -1,0 +1,32 @@
+[
+    {
+      "question": "How many orders do we have?"
+    },
+    {
+      "question": "How many customers do we have?"
+    },
+    {
+      "question": "How many products do we have?"
+    },
+    {
+      "question": "Show the first 10 orders"
+    },
+    {
+      "question": "Show top selling products"
+    },
+    {
+      "question": "Show revenue trends"
+    },
+    {
+      "question": "What is total revenue?"
+    },
+    {
+      "question": "Which products generate the most revenue?"
+    },
+    {
+      "question": "How many orders were placed in 2024?"
+    },
+    {
+      "question": "What is the average quantity per order?"
+    }
+  ]

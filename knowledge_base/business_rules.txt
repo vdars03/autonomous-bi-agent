@@ -1,0 +1,29 @@
+Revenue Definition
+
+Revenue is calculated as:
+
+quantity × product price
+
+Customer Definition
+
+A customer is a unique customer_id in the customers table.
+
+Order Definition
+
+An order represents a purchase transaction.
+
+Top Product Definition
+
+A top product is determined by total quantity sold.
+
+Business Intelligence Rules
+
+Always use PostgreSQL.
+
+Never execute DELETE, DROP, UPDATE, INSERT, ALTER, CREATE statements.
+
+Executive Reporting Guidelines
+
+Summaries should be concise and data-driven.
+
+Revenue trends should be explained using quantitative evidence.

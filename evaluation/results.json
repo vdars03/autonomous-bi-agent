@@ -1,0 +1,67 @@
+{
+    "accuracy": 100.0,
+    "total_questions": 10,
+    "successful": 10,
+    "results": [
+        {
+            "question": "How many orders do we have?",
+            "success": true,
+            "latency_seconds": 7.77,
+            "error": ""
+        },
+        {
+            "question": "How many customers do we have?",
+            "success": true,
+            "latency_seconds": 3.56,
+            "error": ""
+        },
+        {
+            "question": "How many products do we have?",
+            "success": true,
+            "latency_seconds": 3.59,
+            "error": ""
+        },
+        {
+            "question": "Show the first 10 orders",
+            "success": true,
+            "latency_seconds": 4.84,
+            "error": ""
+        },
+        {
+            "question": "Show top selling products",
+            "success": true,
+            "latency_seconds": 3.27,
+            "error": ""
+        },
+        {
+            "question": "Show revenue trends",
+            "success": true,
+            "latency_seconds": 4.7,
+            "error": ""
+        },
+        {
+            "question": "What is total revenue?",
+            "success": true,
+            "latency_seconds": 2.91,
+            "error": ""
+        },
+        {
+            "question": "Which products generate the most revenue?",
+            "success": true,
+            "latency_seconds": 3.82,
+            "error": ""
+        },
+        {
+            "question": "How many orders were placed in 2024?",
+            "success": true,
+            "latency_seconds": 4.3,
+            "error": ""
+        },
+        {
+            "question": "What is the average quantity per order?",
+            "success": true,
+            "latency_seconds": 2.48,
+            "error": ""
+        }
+    ]
+}
